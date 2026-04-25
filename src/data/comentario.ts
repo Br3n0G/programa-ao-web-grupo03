@@ -1,0 +1,47 @@
+import type { Comentario } from "../types";
+
+export const comentarios: Comentario[] = [
+  // --- COMENTÁRIOS APROVADOS (25 itens) ---
+  { id: 1, noticiaId: 1, autorId: 2, texto: "Excelente relato investigativo!", criadoEm: "2026-04-20", aprovado: true },
+  { id: 2, noticiaId: 1, autorId: 3, texto: "Isso é perigoso, a Membrana está muito fina.", criadoEm: "2026-04-21", aprovado: true },
+  { id: 3, noticiaId: 1, autorId: 4, texto: "Precisamos de reforços no local.", criadoEm: "2026-04-21", aprovado: true },
+  { id: 4, noticiaId: 2, autorId: 5, texto: "Os registros batem com o incidente de 1998.", criadoEm: "2026-04-15", aprovado: true },
+  { id: 5, noticiaId: 2, autorId: 7, texto: "Interessante a correlação paranormal.", criadoEm: "2026-04-16", aprovado: true },
+  { id: 6, noticiaId: 3, autorId: 8, texto: "A Ordem já foi avisada?", criadoEm: "2026-04-10", aprovado: true },
+  { id: 7, noticiaId: 3, autorId: 9, texto: "Cuidado com o lodo preto na região.", criadoEm: "2026-04-11", aprovado: true },
+  { id: 8, noticiaId: 1, autorId: 10, texto: "Análise técnica impecável.", criadoEm: "2026-04-22", aprovado: true },
+  { id: 9, noticiaId: 4, autorId: 11, texto: "Vou investigar por conta própria.", criadoEm: "2026-03-20", aprovado: true },
+  { id: 10, noticiaId: 5, autorId: 12, texto: "As coordenadas estão incorretas.", criadoEm: "2026-03-21", aprovado: true },
+  { id: 11, noticiaId: 6, autorId: 1, texto: "Relatório arquivado com sucesso.", criadoEm: "2026-03-22", aprovado: true },
+  { id: 12, noticiaId: 1, autorId: 13, texto: "Ocultismo puro.", criadoEm: "2026-04-22", aprovado: true },
+  { id: 13, noticiaId: 1, autorId: 14, texto: "Ficarei de olho nos sinais.", criadoEm: "2026-04-23", aprovado: true },
+  { id: 14, noticiaId: 2, autorId: 15, texto: "O sinal está oscilando.", criadoEm: "2026-04-17", aprovado: true },
+  { id: 15, noticiaId: 7, autorId: 2, texto: "Vou enviar uma equipe.", criadoEm: "2026-03-01", aprovado: true },
+  { id: 16, noticiaId: 8, autorId: 3, texto: "Nada consta nos arquivos antigos.", criadoEm: "2026-03-02", aprovado: true },
+  { id: 17, noticiaId: 1, autorId: 4, texto: "Assustador.", criadoEm: "2026-04-23", aprovado: true },
+  { id: 18, noticiaId: 9, autorId: 5, texto: "Detectei energia paranormal.", criadoEm: "2026-02-15", aprovado: true },
+  { id: 19, noticiaId: 1, autorId: 7, texto: "Mantenham a discrição.", criadoEm: "2026-04-23", aprovado: true },
+  { id: 20, noticiaId: 10, autorId: 8, texto: "Protocolo de segurança ativado.", criadoEm: "2026-02-16", aprovado: true },
+  { id: 21, noticiaId: 1, autorId: 9, texto: "Eles estão vindo.", criadoEm: "2026-04-23", aprovado: true },
+  { id: 22, noticiaId: 11, autorId: 10, texto: "Não entrem na floresta.", criadoEm: "2026-01-10", aprovado: true },
+  { id: 23, noticiaId: 12, autorId: 11, texto: "A névoa está subindo.", criadoEm: "2026-01-11", aprovado: true },
+  { id: 24, noticiaId: 1, autorId: 12, texto: "Alguém viu o Joui?", criadoEm: "2026-04-23", aprovado: true },
+  { id: 25, noticiaId: 13, autorId: 13, texto: "Concluímos a varredura.", criadoEm: "2026-01-12", aprovado: true },
+
+  // --- COMENTÁRIOS PENDENTES / REJEITADOS (15 itens) ---
+  { id: 26, noticiaId: 1, autorId: 14, texto: "Isso é mentira da Ordem!", criadoEm: "2026-04-23", aprovado: false },
+  { id: 27, noticiaId: 2, autorId: 15, texto: "Quero entrar para o grupo.", criadoEm: "2026-04-18", aprovado: false },
+  { id: 28, noticiaId: 14, autorId: 1, texto: "Spam de propaganda paranormal.", criadoEm: "2026-04-19", aprovado: false },
+  { id: 29, noticiaId: 1, autorId: 2, texto: "Comentário ofensivo deletado.", criadoEm: "2026-04-23", aprovado: false },
+  { id: 30, noticiaId: 3, autorId: 3, texto: "Aguardando moderação...", criadoEm: "2026-04-12", aprovado: false },
+  { id: 31, noticiaId: 1, autorId: 4, texto: "Onde fica a base?", criadoEm: "2026-04-23", aprovado: false },
+  { id: 32, noticiaId: 4, autorId: 5, texto: "Teste de comentário 123.", criadoEm: "2026-03-25", aprovado: false },
+  { id: 33, noticiaId: 15, autorId: 6, texto: "Me ajudem, estou preso!", criadoEm: "2026-03-26", aprovado: false },
+  { id: 34, noticiaId: 1, autorId: 7, texto: "Link suspeito: www.viral.com", criadoEm: "2026-04-23", aprovado: false },
+  { id: 35, noticiaId: 5, autorId: 8, texto: "Texto sem sentido nenhum.", criadoEm: "2026-03-27", aprovado: false },
+  { id: 36, noticiaId: 6, autorId: 9, texto: "Ocultismo é perigoso demais para postar.", criadoEm: "2026-03-28", aprovado: false },
+  { id: 37, noticiaId: 1, autorId: 10, texto: "Aguardando revisão do editor.", criadoEm: "2026-04-23", aprovado: false },
+  { id: 38, noticiaId: 7, autorId: 11, texto: "Comentário duplicado.", criadoEm: "2026-03-05", aprovado: false },
+  { id: 39, noticiaId: 8, autorId: 12, texto: "Conteúdo impróprio para leigos.", criadoEm: "2026-03-06", aprovado: false },
+  { id: 40, noticiaId: 1, autorId: 13, texto: "Finalizando testes de moderação.", criadoEm: "2026-04-23", aprovado: false }
+];
